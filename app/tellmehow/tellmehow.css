@@ -145,6 +145,14 @@
   opacity: 0; transition: opacity 0.08s;
 }
 .tmh .tmh-pyr button.tmh-b.flash::after { opacity: 1; }
+/* button numbers, in the site's pixel font: engraved when dark, inked when lit */
+.tmh .tmh-pyr button.tmh-b::before {
+  content: attr(data-n);
+  position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none;
+  font-family: var(--tmh-pixel); font-size: calc(var(--size) * 0.2); line-height: 1;
+  color: rgba(243, 244, 255, 0.32); text-shadow: 0 2px 0 rgba(0, 0, 0, 0.55);
+}
+.tmh .tmh-pyr button.tmh-b.on::before { color: rgba(10, 8, 25, 0.72); text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35); }
 
 .tmh-status { min-height: 1.8em; margin-top: 16px; text-align: center; color: var(--tmh-cyan); font-size: 11px; -webkit-user-select: text; user-select: text; }
 .tmh-status.faint { color: rgba(243, 244, 255, 0.14); }
