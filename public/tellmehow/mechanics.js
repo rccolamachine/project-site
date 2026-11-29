@@ -99,6 +99,7 @@
       wheel(g, d) {
         if (d.i == null || g.isOn(d.i)) return;
         g.s.v[d.i] = Math.min(1, g.s.v[d.i] + Math.min(Math.abs(d.dy), 120) / 700);
+        if (g.s.v[d.i] > 0.97) g.s.v[d.i] = 1;
         g.set(d.i, g.s.v[d.i]);
       },
     },
@@ -1343,8 +1344,10 @@
     setup(g) { g.s.v = [0, 0, 0, 0, 0, 0]; },
     on: {
       wheel(g, d) {
-        if (d.i == null || g.isOn(d.i) || Math.abs(d.dx || 0) <= Math.abs(d.dy || 0)) return;
+        if (d.i == null || g.isOn(d.i)) return;
+        if (Math.abs(d.dx || 0) <= Math.abs(d.dy || 0)) { if (g.t - (g.s.nudge || 0) > 400) { g.s.nudge = g.t; g.flashSilent(d.i, 90); } return; }
         g.s.v[d.i] = Math.min(1, g.s.v[d.i] + Math.min(Math.abs(d.dx), 120) / 600);
+        if (g.s.v[d.i] > 0.97) g.s.v[d.i] = 1;
         g.set(d.i, g.s.v[d.i]);
       },
     },
