@@ -46,7 +46,7 @@ const ROUTE_CATALOG = [
       section: "Play",
       title: "Reactor",
       description:
-        "Chemical sandbox: throw some atoms into a box, change the conditions, and watch matter change. Can you synthesize the molecules in the catalogue? New: build your own automation flow!",
+        "Chemical sandbox: throw some atoms into a box, change the conditions, and watch matter change. Can you synthesize the molecules in the catalogue? Build your own automation flow!",
       cta: "Do computational chemistry",
     },
     about: {
@@ -69,6 +69,23 @@ const ROUTE_CATALOG = [
     about: {
       title: "Pipets",
       desc: "A live window into two creatures living full-time on a Raspberry Pi, in 2D or 3D.",
+    },
+  },
+  {
+    href: "/tellmehow",
+    label: "Tell Me How",
+    nav: true,
+    sitemap: true,
+    home: {
+      section: "Play",
+      title: "Tell Me How",
+      description:
+        "New: Light up all six buttons. Every level has a different rule, and working out the rule is the game.",
+      cta: "Figure it out",
+    },
+    about: {
+      title: "Tell Me How",
+      desc: "A puzzle game where working out the rule is the game.",
     },
   },
   {
