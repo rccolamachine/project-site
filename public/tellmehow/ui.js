@@ -58,9 +58,9 @@
     <div class="tmh-stage">
       <div class="tmh-pips"></div>
       <div class="tmh-pyr" role="group" aria-label="Six buttons">
-        <div class="tmh-row"><button class="tmh-b" data-i="0" aria-label="Button 1"></button></div>
-        <div class="tmh-row"><button class="tmh-b" data-i="1" aria-label="Button 2"></button><button class="tmh-b" data-i="2" aria-label="Button 3"></button></div>
-        <div class="tmh-row"><button class="tmh-b" data-i="3" aria-label="Button 4"></button><button class="tmh-b" data-i="4" aria-label="Button 5"></button><button class="tmh-b" data-i="5" aria-label="Button 6"></button></div>
+        <div class="tmh-row"><button class="tmh-b" data-i="0" data-n="1" aria-label="Button 1"></button></div>
+        <div class="tmh-row"><button class="tmh-b" data-i="1" data-n="2" aria-label="Button 2"></button><button class="tmh-b" data-i="2" data-n="3" aria-label="Button 3"></button></div>
+        <div class="tmh-row"><button class="tmh-b" data-i="3" data-n="4" aria-label="Button 4"></button><button class="tmh-b" data-i="4" data-n="5" aria-label="Button 5"></button><button class="tmh-b" data-i="5" data-n="6" aria-label="Button 6"></button></div>
       </div>
       <div class="tmh-status" aria-live="polite"></div>
       <img class="tmh-mirror" alt="" hidden>
