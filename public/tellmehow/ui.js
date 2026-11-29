@@ -630,7 +630,10 @@
       if (!el.contains(e.target) || !e.target.closest('.tmh-stage')) return;
       e.preventDefault();
       const k = e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? 400 : 1;
-      game.emit('wheel', { dy: e.deltaY * k, dx: e.deltaX * k, i: btnAt(e.clientX, e.clientY) });
+      let dy = e.deltaY * k, dx = e.deltaX * k;
+      // Shift + wheel means "sideways" to people, but some browsers (Chrome on Windows) still report it as vertical
+      if (e.shiftKey && !dx && dy) { dx = dy; dy = 0; }
+      game.emit('wheel', { dy, dx, shift: e.shiftKey, i: btnAt(e.clientX, e.clientY) });
     }, { passive: false });
 
     // ---------------- keyboard & text
