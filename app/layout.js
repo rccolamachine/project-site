@@ -5,6 +5,7 @@ import "./globals.css";
 import "leaflet/dist/leaflet.css";
 import SiteHeader from "@/components/SiteHeader";
 import Footer from "@/components/Footer";
+import TellMeHowTracker from "@/components/TellMeHowTracker";
 
 const pixel = Press_Start_2P({
   weight: "400",
@@ -41,6 +42,7 @@ export default function RootLayout({ children }) {
         className={`${geistSans.variable} ${geistMono.variable} ${pixel.variable}`}
       >
         <div className="crtOverlay" aria-hidden="true" />
+        <TellMeHowTracker />
         <div className="shell">
           <SiteHeader />
           <main className="main">{children}</main>

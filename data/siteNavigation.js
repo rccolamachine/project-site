@@ -72,6 +72,23 @@ const ROUTE_CATALOG = [
     },
   },
   {
+    href: "/tellmehow",
+    label: "Tell Me How",
+    nav: true,
+    sitemap: true,
+    home: {
+      section: "Play",
+      title: "Tell Me How",
+      description:
+        "New: Light up all six buttons. Every level has a different rule, and working out the rule is the game.",
+      cta: "Figure it out",
+    },
+    about: {
+      title: "Tell Me How",
+      desc: "A puzzle game where working out the rule is the game.",
+    },
+  },
+  {
     href: "/button",
     label: "Button",
     nav: true,
