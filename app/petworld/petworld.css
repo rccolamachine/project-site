@@ -3,6 +3,40 @@
   margin-bottom: 14px;
 }
 
+/* the viewer's 2D/3D choice, between the intro text and the embed */
+.petViewBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 10px;
+}
+
+.petViewLabel {
+  color: var(--muted);
+}
+
+.petViewSelect {
+  width: auto;
+  min-width: 120px;
+  padding: 8px 10px;
+}
+
+.petViewFull {
+  margin-left: auto;
+  color: var(--muted);
+}
+
+/* iPhone: a link to the viewer's full-page mode instead of the embed */
+.petFullPage {
+  gap: 14px;
+  align-content: center;
+}
+
+.petFullPage p {
+  margin: 0;
+}
+
 .petFrameWrap {
   position: relative;
   width: 100%;
