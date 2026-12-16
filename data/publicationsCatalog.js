@@ -47,6 +47,7 @@ export const publicationsCatalog = [
       "https://www.sciencedirect.com/science/chapter/handbook/abs/pii/S0168127321000040",
     journal: "Handbook on the Physics and Chemistry of Rare Earths",
     year: 2021,
+    pdfFileName: "pub-trivalentFElementSeparations.pdf",
     tags: ["review", "rare-earths", "catalysis"],
   },
   {
