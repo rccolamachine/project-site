@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "reactor:recipe-search": "node scripts/reactor_recipe_search.mjs",
-    "spotify:update-snapshot": "node scripts/update_spotify_playlist_snapshot.mjs"
+    "spotify:update-snapshot": "node scripts/update_spotify_playlist_snapshot.mjs",
+    "spotify:refresh-token": "node scripts/spotify_get_refresh_token.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",
